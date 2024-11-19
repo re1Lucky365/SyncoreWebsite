@@ -1,0 +1,54 @@
+/* src/styles/globals.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent-color: #22851e;
+}
+
+/* 自定义样式 */
+.top-contact {
+  @apply bg-custom-green text-white py-2;
+}
+
+.top-contact a {
+  @apply hover:text-yellow-300 transition-colors duration-200;
+}
+
+/* 添加响应式背景图片控制 */
+.hero-section {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+  height:0%;
+  aspect-ratio: 5/2;
+}
+
+/*.hero-section h1 {
+  font-size: 4vw;  
+}
+*/
+.hero-section p {
+  font-size: 2vw;  
+  line-height: 1.5;
+}
+
+
+
+@media (max-width: 640px) {
+  .hero-section {
+    padding: 0rem; 
+    
+  }
+  
+  .hero-section h1 {
+    font-size: 1.5rem; 
+    
+  }
+  
+  .hero-section p {
+    font-size: 1rem; 
+  }
+} 
