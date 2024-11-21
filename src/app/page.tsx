@@ -7,29 +7,28 @@ export default function HomePage() {
   return (
     <div className="flex flex-col min-h-screen">
       {/* Hero Section */}
-      <section className="relative text-white py-2 md:py-24 hero-section" style={{
-  backgroundImage: `url('/images/as_slide-2.jpg')`,  // 修改这行
-  
-}}>
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl space-y-0 sm:space-y-1 md:space-y-4 lg:space-y-6 sm:pt-2 md:pt-8 lg:pt-12 m-0">
-            <h1 className="text-1xl sm:text-3xl md:text-5xl font-bold m-3">
+      <section className="relative text-white hero-section" style={{
+        backgroundImage: `url('/images/as_slide-2.jpg')`
+      }}>
+        <div className="container mx-auto px-4 md:px-8 lg:px-12">
+          <div className="max-w-3xl lg:max-w-7xl">
+            <h1 className="font-bold">
               专业的电气服务解决方案
             </h1>
-            <p className=" text-sm sm:text-base">
+            <p>
               提供全方位的电气安装、维修和咨询服务，
               为您的家居和商业空间保驾护航。
             </p>
-            <div className="flex gap-4">
+            <div className="flex gap-4 button-group">
               <Link 
                 href="/contact"
-                className="bg-white text-blue-600 px-6 py-3 rounded-md font-medium hover:bg-blue-50 transition-colors"
+                className="bg-white text-blue-600 px-6 py-0.5 sm:py-3 rounded-md font-medium hover:bg-blue-50 transition-colors"
               >
                 联系我们
               </Link>
               <Link 
                 href="/services"
-                className="border border-white px-6 py-3 rounded-md font-medium hover:bg-white/10 transition-colors"
+                className="border border-white px-6 py-0.5 sm:py-3 rounded-md font-medium hover:bg-white/10 transition-colors"
               >
                 了解更多
               </Link>
